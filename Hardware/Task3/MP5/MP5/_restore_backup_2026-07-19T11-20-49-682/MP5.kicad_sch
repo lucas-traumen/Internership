@@ -1,0 +1,433 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ecc38f06-79c4-4695-aec7-4a289bc9c6ce")
+	(paper "A4")
+	(lib_symbols)
+	(no_connect
+		(at 184.15 105.41)
+		(uuid "75e3309c-e4e8-4120-868b-de316d4161be")
+	)
+	(no_connect
+		(at 184.15 97.79)
+		(uuid "7f928d6a-717b-493d-b46a-e44387a2af29")
+	)
+	(wire
+		(pts
+			(xy 76.2 58.42) (xy 96.52 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b11991-0668-421a-9ff0-d860f0691f29")
+	)
+	(wire
+		(pts
+			(xy 119.38 58.42) (xy 161.29 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af0924b-6bf3-41dc-a660-348c12450140")
+	)
+	(wire
+		(pts
+			(xy 161.29 58.42) (xy 161.29 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee0c6ee7-aedd-4ecb-b3b4-eb654bdae200")
+	)
+	(sheet
+		(at 53.34 45.72)
+		(size 22.86 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 35 26 1)
+		)
+		(fill
+			(color 255 44 0 0.231372549)
+		)
+		(uuid "42f6fc88-b629-4d20-8a08-e56af2992352")
+		(property "Sheetname" "Power-220VAC-5VDC"
+			(at 53.34 44.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-220VAC-5VDC.kicad_sch"
+			(at 53.34 71.7784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "+5V" output
+			(at 76.2 58.42 0)
+			(uuid "ba72b588-ca5b-4697-a2c7-3924cdc10129")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 45.72)
+		(size 22.86 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 85 40 1)
+		)
+		(fill
+			(color 230 93 28 0.1019607843)
+		)
+		(uuid "611ec13d-c2b8-46c3-a985-afe451c5b642")
+		(property "Sheetname" "Power-5VDC-3.3VDC"
+			(at 96.52 44.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-5VDC-3.3VDC.kicad_sch"
+			(at 96.52 71.7784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" output
+			(at 119.38 58.42 0)
+			(uuid "e1b33986-2b09-4663-99b0-93108c8b26b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" input
+			(at 96.52 58.42 180)
+			(uuid "da740f8c-3113-4f23-8ada-71aa1114a5c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 236.22 100.33)
+		(size 30.48 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 243 24 1)
+		)
+		(uuid "796b2d37-653e-4383-8cfc-5d0050ae4c8b")
+		(property "Sheetname" "ExternelPort-PCF8574"
+			(at 236.22 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ExternelPort-PCF8574.kicad_sch"
+			(at 236.22 128.8546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 68.58)
+		(size 45.72 60.452)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 238 17 255 1)
+		)
+		(fill
+			(color 255 19 239 0.07843137255)
+		)
+		(uuid "bac24a23-64a8-46b3-85bd-1e6a2bf90354")
+		(property "Sheetname" "MCU-8266"
+			(at 138.43 67.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU-8266.kicad_sch"
+			(at 138.43 129.6904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 161.29 68.58 90)
+			(uuid "9d46c109-148a-4960-8821-af183e884810")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RELAY1" output
+			(at 138.43 111.76 180)
+			(uuid "cdf0d514-ca11-46f2-bbc0-0ac5655904f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 184.15 97.79 0)
+			(uuid "a79a480e-5fa1-45d1-8c32-a9e27dc1b929")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 184.15 105.41 0)
+			(uuid "971d09f7-1afc-46bc-9b5f-d30aa2c4afd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 194.31 101.6)
+		(size 31.75 26.035)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 165 255 23 1)
+		)
+		(fill
+			(color 171 255 47 0.05882352941)
+		)
+		(uuid "dcc9bc4c-621e-448f-a391-b0005f56cce8")
+		(property "Sheetname" "6-CH_Switching_Module"
+			(at 194.31 100.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "6-CH_Switching_Module.kicad_sch"
+			(at 194.31 128.2934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 210.82 101.6 90)
+			(uuid "ef23c570-08cc-4155-9569-b78b1679005d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RELAY1" input
+			(at 226.06 115.57 0)
+			(uuid "19f0566d-7112-44ea-9603-f31379144a8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.835 55.245)
+		(size 25.4 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 69 255 165 1)
+		)
+		(uuid "f29dfedc-2429-43e8-a971-cdfd0bc792ee")
+		(property "Sheetname" "ReadInput_SW"
+			(at 203.835 54.5334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ReadInput_SW.kicad_sch"
+			(at 203.835 83.7696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MP5"
+				(path "/ecc38f06-79c4-4695-aec7-4a289bc9c6ce"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

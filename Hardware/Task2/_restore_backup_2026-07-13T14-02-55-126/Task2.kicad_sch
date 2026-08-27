@@ -1,0 +1,485 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "fd936f09-4357-4c36-9376-134dc715bae5")
+	(paper "A4")
+	(lib_symbols)
+	(no_connect
+		(at 135.255 85.852)
+		(uuid "a264c448-34f7-46ec-aba3-09540ee7a7b4")
+	)
+	(wire
+		(pts
+			(xy 126.365 68.58) (xy 135.255 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a0df9b-e0ba-44c7-891a-d328af1f05f6")
+	)
+	(wire
+		(pts
+			(xy 114.935 58.42) (xy 126.365 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de851b7-a96e-4eb0-8f90-edd22164cf53")
+	)
+	(wire
+		(pts
+			(xy 126.365 58.42) (xy 126.365 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fad6fb2-53bb-43c1-82a5-6a9cb6ec80e7")
+	)
+	(wire
+		(pts
+			(xy 73.025 57.15) (xy 92.075 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f37e3e-48d0-4700-9e4c-e9f1e6c76ffa")
+	)
+	(sheet
+		(at 135.255 57.277)
+		(size 45.974 60.325)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 238 17 255 1)
+		)
+		(fill
+			(color 255 19 239 0.07843137255)
+		)
+		(uuid "231aa14f-1b8c-43ac-9f0a-c5ae309894a9")
+		(property "Sheetname" "MCU-8266"
+			(at 135.255 56.4916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU-8266.kicad_sch"
+			(at 135.255 118.2604 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 135.255 68.58 180)
+			(uuid "be4644a5-1a52-4d6e-8579-78ec79537b92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 217.17 126.365)
+		(size 24.13 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 21 255 19 1)
+		)
+		(fill
+			(color 34 255 114 0.05098039216)
+		)
+		(uuid "57d0e480-77ff-4141-b69a-f6a449cbb63b")
+		(property "Sheetname" "PCF_Module"
+			(at 217.17 125.6534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCF_Module.kicad_sch"
+			(at 217.17 151.0796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.995 110.49)
+		(size 27.305 23.495)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 34 174 255 1)
+		)
+		(fill
+			(color 23 137 255 0.07058823529)
+		)
+		(uuid "6c475aa0-16fd-4424-995d-58a26ccf7ee8")
+		(property "Sheetname" "RTC"
+			(at 86.995 109.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RTC.kicad_sch"
+			(at 86.995 134.6434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 50.8)
+		(size 23.495 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 35 26 1)
+		)
+		(fill
+			(color 255 44 0 0.231372549)
+		)
+		(uuid "7024845e-9610-42c1-8084-5a16341a6888")
+		(property "Sheetname" "Power-220VAC-5VDC"
+			(at 49.53 50.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-220VAC-5VDC.kicad_sch"
+			(at 49.53 76.8584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 49.53 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "+5V" output
+			(at 73.025 57.15 0)
+			(uuid "b4ea6484-edd9-4322-ab67-6562759e3fb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 92.075 50.8)
+		(size 22.86 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 85 40 1)
+		)
+		(fill
+			(color 230 93 28 0.1019607843)
+		)
+		(uuid "80d3af74-ef95-40cd-a677-7f82403d1374")
+		(property "Sheetname" "Power-5VDC-3.3VDC"
+			(at 92.075 50.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-5VDC-3.3VDC.kicad_sch"
+			(at 92.075 76.8584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" output
+			(at 114.935 58.42 0)
+			(uuid "fa9988a9-2b34-410f-8edc-09c2fa9f7db9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" input
+			(at 92.075 57.15 180)
+			(uuid "388ac3a3-eb1b-4745-832f-ab69927c6023")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.215 27.94)
+		(size 22.86 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 186 19 255 1)
+		)
+		(fill
+			(color 191 28 255 0.1607843137)
+		)
+		(uuid "94dffb73-05f5-4fa9-9c99-930d6c4b8066")
+		(property "Sheetname" "Lora_Module"
+			(at 196.215 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Lora_Module.kicad_sch"
+			(at 196.215 48.8446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.085 113.03)
+		(size 19.05 23.495)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 90 18 255 1)
+		)
+		(fill
+			(color 124 81 255 0.07058823529)
+		)
+		(uuid "b53911af-c824-47ae-ae5d-6a0896671f0a")
+		(property "Sheetname" "ASC_Module"
+			(at 45.085 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ASC_Module.kicad_sch"
+			(at 45.085 137.1096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.185 72.39)
+		(size 31.75 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 165 255 23 1)
+		)
+		(fill
+			(color 171 255 47 0.05882352941)
+		)
+		(uuid "d5b95149-eccf-47d4-8b73-0d5138fbe80f")
+		(property "Sheetname" "1-CH_Switching_Module"
+			(at 210.185 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "1-CH_Switching_Module.kicad_sch"
+			(at 210.185 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Task2"
+				(path "/fd936f09-4357-4c36-9376-134dc715bae5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,579 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "798676c8-4465-4599-8dd9-8d3f070f0d55")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 187.96 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0eff59d7-f210-4edf-8f4e-d58f856044b8")
+	)
+	(wire
+		(pts
+			(xy 146.05 62.23) (xy 187.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14ca9a27-a989-446d-863e-d5bf91b266c5")
+	)
+	(wire
+		(pts
+			(xy 232.41 63.5) (xy 223.52 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "162d0e5e-0d26-4d4c-ad78-6614fe14719a")
+	)
+	(wire
+		(pts
+			(xy 224.79 66.04) (xy 224.79 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c792e95-bf05-4715-aa39-c6ead2b60c12")
+	)
+	(wire
+		(pts
+			(xy 222.25 91.44) (xy 210.82 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ec39a78-604d-43fa-979d-a32cea7c30d7")
+	)
+	(wire
+		(pts
+			(xy 232.41 60.96) (xy 222.25 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "625de410-a2be-4eed-b332-294760c4426a")
+	)
+	(wire
+		(pts
+			(xy 245.11 44.45) (xy 187.96 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "645b3dbc-db44-403a-a82f-9661a182869e")
+	)
+	(wire
+		(pts
+			(xy 224.79 101.6) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ea48536-03dc-4939-9b12-844a4f14220b")
+	)
+	(wire
+		(pts
+			(xy 232.41 68.58) (xy 226.06 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7026ad01-f579-4e8f-b5f9-adcf6e9b8872")
+	)
+	(wire
+		(pts
+			(xy 223.52 96.52) (xy 210.82 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75559231-327c-4b73-b2da-25cbbbb02f8c")
+	)
+	(wire
+		(pts
+			(xy 220.98 86.36) (xy 220.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eebeecd-9551-4a11-b908-3b0405e1b684")
+	)
+	(wire
+		(pts
+			(xy 187.96 44.45) (xy 187.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8095c63f-44d0-43aa-81a8-9c0fe539d911")
+	)
+	(wire
+		(pts
+			(xy 222.25 60.96) (xy 222.25 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83dc477f-9a1f-4f3f-9b7f-0ed6f369b1d6")
+	)
+	(wire
+		(pts
+			(xy 226.06 106.68) (xy 210.82 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac5ea3b-15dd-4be9-a57d-abaaa7167098")
+	)
+	(wire
+		(pts
+			(xy 187.96 62.23) (xy 187.96 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90cd5256-f4c6-458c-a5f7-19c4cceee081")
+	)
+	(wire
+		(pts
+			(xy 226.06 68.58) (xy 226.06 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982b7ded-750c-4e0f-880c-61d616c1accb")
+	)
+	(wire
+		(pts
+			(xy 232.41 66.04) (xy 224.79 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa15a23b-6f13-477e-8784-76c32992658a")
+	)
+	(wire
+		(pts
+			(xy 210.82 86.36) (xy 220.98 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1fee49-8cec-4027-b9f7-fa1f2f971b46")
+	)
+	(wire
+		(pts
+			(xy 223.52 63.5) (xy 223.52 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4466cc5-2fbb-47aa-b9e0-06bc71068beb")
+	)
+	(wire
+		(pts
+			(xy 245.11 53.34) (xy 245.11 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bfced9-ebcc-4e11-86e9-5fffdb5184ee")
+	)
+	(wire
+		(pts
+			(xy 102.87 62.23) (xy 123.19 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8cabac9-b710-4dcf-a905-a5b27cd6ab7b")
+	)
+	(wire
+		(pts
+			(xy 220.98 58.42) (xy 232.41 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb515224-028b-49d4-b255-5024da4c5a92")
+	)
+	(sheet
+		(at 80.01 49.53)
+		(size 22.86 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 35 26 1)
+		)
+		(fill
+			(color 255 44 0 0.231372549)
+		)
+		(uuid "79f3b158-eeab-472c-a38c-02bd93daf82e")
+		(property "Sheetname" "Power-220VAC-5VDC"
+			(at 80.01 48.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-220VAC-5VDC.kicad_sch"
+			(at 80.01 75.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 80.01 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "+5V" output
+			(at 102.87 62.23 0)
+			(uuid "d7039509-39f5-4fe6-a7b4-dc6667703525")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MP6"
+				(path "/798676c8-4465-4599-8dd9-8d3f070f0d55"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 72.39)
+		(size 45.72 60.452)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 238 17 255 1)
+		)
+		(fill
+			(color 255 19 239 0.07843137255)
+		)
+		(uuid "97559348-fff8-4897-b7f9-b663eebda646")
+		(property "Sheetname" "MCU-8266"
+			(at 165.1 71.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU-8266.kicad_sch"
+			(at 165.1 133.5004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 187.96 72.39 90)
+			(uuid "314fc01b-2e60-4390-87c7-3288018e5689")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO12" bidirectional
+			(at 210.82 86.36 0)
+			(uuid "7544699e-de51-4f69-85ad-0f860421f833")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO13" bidirectional
+			(at 210.82 91.44 0)
+			(uuid "cf4dd1d8-c6d0-41de-a974-6b8dfc3f4e97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO14" bidirectional
+			(at 210.82 96.52 0)
+			(uuid "3f874edb-7dfc-400f-8229-c5e33527e351")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO15" bidirectional
+			(at 210.82 101.6 0)
+			(uuid "29e7e70b-3ef8-4645-935d-8b3bca7594ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO16" bidirectional
+			(at 210.82 106.68 0)
+			(uuid "2ad2d1d2-6069-4a5c-8870-f1744a1d1195")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MP6"
+				(path "/798676c8-4465-4599-8dd9-8d3f070f0d55"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 49.53)
+		(size 22.86 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 255 85 40 1)
+		)
+		(fill
+			(color 230 93 28 0.1019607843)
+		)
+		(uuid "bae99656-d954-417d-b0ad-10c34e2925c3")
+		(property "Sheetname" "Power-5VDC-3.3VDC"
+			(at 123.19 48.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power-5VDC-3.3VDC.kicad_sch"
+			(at 123.19 75.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" output
+			(at 146.05 62.23 0)
+			(uuid "5178e641-ab4c-403a-a373-9704759b2b22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" input
+			(at 123.19 62.23 180)
+			(uuid "ddc0e5e6-b2bb-46ec-908c-bf06b22ca5d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MP6"
+				(path "/798676c8-4465-4599-8dd9-8d3f070f0d55"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 232.41 53.34)
+		(size 23.495 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 186 19 255 1)
+		)
+		(fill
+			(color 191 28 255 0.1607843137)
+		)
+		(uuid "f0670201-23d1-4e8f-ba57-3b090a046867")
+		(property "Sheetname" "Lora_Module"
+			(at 232.41 52.5546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Lora_Module.kicad_sch"
+			(at 232.41 74.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 245.11 53.34 90)
+			(uuid "cc537276-21ac-43bf-968f-9383acf79b10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO12" bidirectional
+			(at 232.41 58.42 180)
+			(uuid "70b29024-7a21-48bf-8cf7-70c4688b63ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO13" bidirectional
+			(at 232.41 60.96 180)
+			(uuid "6f45ba71-d57c-436c-af7e-4601adb9f431")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO14" bidirectional
+			(at 232.41 63.5 180)
+			(uuid "2593139d-0b49-4348-ae76-50c35b5d9626")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO15" bidirectional
+			(at 232.41 66.04 180)
+			(uuid "79bf6f46-64fa-43ff-a471-fd70042cc6af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO16" bidirectional
+			(at 232.41 68.58 180)
+			(uuid "221e80b8-0726-4852-b304-b3b2c1d732cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MP6"
+				(path "/798676c8-4465-4599-8dd9-8d3f070f0d55"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
